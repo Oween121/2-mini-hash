@@ -1,4 +1,3 @@
-:%s/^<<<<<<< HEAD$/
 # Mina script från AS20 på Frans
 Övning 2 – MD5 Hash Cracker med Hashcat
 
@@ -32,3 +31,18 @@ Antal hashvärden: 10
 Återställda lösenord: 10 av 10
 
 Körtid: cirka 30 sekunder
+
+
+Övning 1 – Linux systeminformation
+
+Syftet med skriptet är att samla information om Linux-systemet, användaren, diskutrymme, minne, processor och nätverk.
+
+Köra skriptet
+
+Kör följande kommando i terminalen:
+
+./script.sh
+
+Skärmdump
+
+![Skärmdump](https://github.com/Oween121/2-mini-hash/blob/main/dump.png)

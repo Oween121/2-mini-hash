@@ -15,27 +15,24 @@ id
 
 echo ""
 echo "[+] DISKUTRYMME"
-df -h
+df -h /
 
 echo ""
 echo "[+] MINNE"
 free -h
 
 echo ""
-echo "[+] PROCESSOR"
-lscpu
+echo "[+] PROCESSORKÄRNOR"
+nproc
 
 echo ""
-echo "[+] AKTUELLA PROCESSER"
-ps aux
+echo "[+] SYSTEMBELASTNING"
+uptime
 
 echo ""
 echo "[+] AKTUELLT DATUM"
 date
 
-echo ""
-echo "[+] HÅRDVARA"
-sudo lshw --short
 
 echo ""
 echo "[+] VÄRDNAMN"
@@ -43,7 +40,7 @@ hostname
 
 echo ""
 echo "[+] NÄTVERK"
-ip addr
+hostname -I
 
 echo ""
 echo "============================================================"
