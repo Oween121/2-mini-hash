@@ -78,9 +78,5 @@ VirusTotal – EICAR
 
 
 
-!\[Event ID 1116](event-1116.png)
-
-
-
-!\[Event ID 1117](event-1117.png)
+\[Visa skärmdump](dump.png)
 
