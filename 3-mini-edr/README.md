@@ -78,5 +78,7 @@ VirusTotal – EICAR
 
 
 
-\[Visa skärmdump](dump.png)
+\[Visa skärmdump](./dump.png)
+
+
 
