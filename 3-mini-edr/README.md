@@ -78,7 +78,7 @@ VirusTotal – EICAR
 
 
 
-\[Visa skärmdump](./dump.png)
+\[Visa skärmdump på GitHub] (https://github.com/Oween121/2-mini-hash/blob/main/3-mini-edr/dump.png)
 
 
 
