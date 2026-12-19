@@ -65,3 +65,11 @@ Jag körde scriptet utan sudo och fick fram en lista över SUID-filer och capabi
 
 
 Källa: https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS
+
+
+
+
+
+Bonus 2 – SSH-signering
+
+Jag har skapat ett SSH-nyckelpar och kopplat den publika nyckeln till GitHub och ställt in Git så att mina commits signeras automatiskt.
