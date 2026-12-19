@@ -44,5 +44,24 @@ Kör följande kommando i terminalen:
 ./script.sh
 
 Skärmdump
-
+ 
 ![Skärmdump](https://github.com/Oween121/2-mini-hash/blob/main/dump.png)
+
+
+
+
+Bonus 1 – LinPEAS
+
+
+Jag använde LinPEAS för att kolla igenom mitt Linux-system och se vilka filer som har speciella behörigheter.
+
+Jag valde två kommandon från LinPEAS och lade till dem i mitt eget script.sh.
+
+SUID-filer: Letar efter filer som har SUID-behörighet. Hämtat från linpeas.sh rad 23657.
+
+Capabilities: Letar efter filer som har särskilda behörigheter. Hämtat från linpeas.sh rad 24008.
+
+Jag körde scriptet utan sudo och fick fram en lista över SUID-filer och capabilities som finns i systemet.
+
+
+Källa: https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS
