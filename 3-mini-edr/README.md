@@ -82,3 +82,51 @@ VirusTotal – EICAR
 
 
 
+
+
+Bonus 1 – VirusTotal
+
+
+
+Jag har skapat ett Python-skript som kontrollerar en SHA-256-hash mot VirusTotal.
+
+
+
+Skriptet kontrollerar att hashen har rätt format och använder min VirusTotal API-nyckel via miljövariabeln VT\_API\_KEY. API-nyckeln finns inte direkt i skriptet.
+
+
+
+Skriptet hanterar olika svar från VirusTotal, till exempel om hashen finns, om den saknas eller om API-nyckeln är felaktig.
+
+
+
+Skript:
+
+
+
+virustotal-lookup.py
+
+
+
+Körs med:
+
+
+
+python .\\virustotal-lookup.py SHA256-HASH
+
+
+
+Testresultat:
+
+
+
+Jag testade skriptet med SHA-256-hashen från av-test.py.
+
+
+
+Resultatet blev: Hashen finns inte i VirusTotal.
+
+
+
+Det visar att skriptet kunde kontakta VirusTotal och hantera svaret när hashen saknades.
+
