@@ -73,3 +73,14 @@ Källa: https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS
 Bonus 2 – SSH-signering
 
 Jag har skapat ett SSH-nyckelpar och kopplat den publika nyckeln till GitHub och ställt in Git så att mina commits signeras automatiskt.
+
+
+Bonus 1 – SSM-PIN2
+
+Jag skapade ett Python-script som löser SSM-PIN2 genom att testa sexsiffriga numeriska PIN-koder.
+
+Scriptet använder MD5 följt av SHA-1 på MD5-resultatets råa bytes. Det testar möjliga PIN-koder tills en matchning hittas.
+
+Fil: solve-pin2.py
+
+Resultat: PIN-koden hittades och verifierades på utmaningssidan.
