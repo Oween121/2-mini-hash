@@ -12,6 +12,7 @@ Kör följande kommando i terminalen:
 
 Skärmdump
 
+![Skärmdump](dump.png)
 
 
 Bonus 1 – LinPEAS
